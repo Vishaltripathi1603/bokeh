@@ -128,6 +128,7 @@ __all__ = (
     'LatLon',
     'LegendClickPolicy',
     'LegendLocation',
+    'LightDarkControl',
     'LineCap',
     'LineDash',
     'LineJoin',
@@ -494,6 +495,10 @@ LegendClickPolicy = _string_enumeration(LegendClickPolicyType)
 LegendLocationType = AnchorType
 #: Specify a fixed location for a legend.
 LegendLocation = Anchor
+
+type LightDarkControlType = Literal["switch"]
+#: Specify how a color scheme selector is rendered.
+LightDarkControl = _string_enumeration(LightDarkControlType)
 
 type LineCapType = Literal["butt", "round", "square"]
 #: Specify how stroked lines should be terminated.
