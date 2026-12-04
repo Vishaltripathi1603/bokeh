@@ -349,7 +349,7 @@ type CalendarPositionType = Literal["auto", "above", "below"]
 #: Specify a position for the DatePicker calendar to display.
 CalendarPosition = _string_enumeration(CalendarPositionType)
 
-type ColorSchemeType = Literal["auto", "light", "dark"]
+type ColorSchemeType = Literal["system", "light", "dark"]
 #: Specify a color scheme for the document.
 ColorScheme = _string_enumeration(ColorSchemeType)
 

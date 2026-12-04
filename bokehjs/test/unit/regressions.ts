@@ -910,7 +910,7 @@ describe("Bug", () => {
             visible: true,
             context_menu: null,
           },
-          color_scheme: "auto",
+          color_scheme: "system",
         },
         roots: [{
           $type: "ModelWithUnsetReadonly",
